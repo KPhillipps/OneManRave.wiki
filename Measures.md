@@ -8,4 +8,5 @@ Spectral flux is a measure of how quickly the power spectrum of a signal is chan
 # Pitch
 
 
-# Beat Detection
+# BPM
+In these case, we uses Aubio Library to detect that.
