@@ -26,7 +26,13 @@ To install the ``madmom`` package, you must have either Python 2.7 or Python 3.5
 - `pip3 install pyfftw`
 
 
-#### Install form source
+#### Install Madmon from source
+-------------
 
 `git clone --recursive https://github.com/CPJKU/madmom.git`
 
+
+#### Install Aubio
+-------------
+
+- `pip3 install aubio`
