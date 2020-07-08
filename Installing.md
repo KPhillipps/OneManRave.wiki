@@ -35,4 +35,4 @@ To install the ``madmom`` package, you must have either Python 2.7 or Python 3.5
 #### Install Aubio
 -------------
 
-- `pip3 install aubio`
+`pip3 install aubio`
