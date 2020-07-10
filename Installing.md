@@ -36,3 +36,14 @@ To install the ``madmom`` package, you must have either Python 2.7 or Python 3.5
 -------------
 
 `pip3 install aubio`
+
+
+#### Audio visualization
+-------------
+```
+pip install pyqtgraph
+pip3 install --user pyqt5  
+sudo apt-get install python3-pyqt5  
+sudo apt-get install pyqt5-dev-tools
+sudo apt-get install qttools5-dev-tools
+```
