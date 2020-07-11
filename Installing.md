@@ -84,4 +84,4 @@ sudo apt-get install qttools5-dev-tools
 #### Install pySerial
 ----
 
-`pip3 install` 
+`pip3 install pyserial` 
