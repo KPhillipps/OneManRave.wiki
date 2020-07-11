@@ -1,6 +1,8 @@
-Send data from Python ESP32 by USB
+Send data from Python ESP32 by USB.
+
 `pip3 install pyserial`
-Code
+
+## Code
 ``` Python
 #SeriaPort class to comunicate Python with ESP32
 
