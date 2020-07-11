@@ -1,7 +1,7 @@
 
 
 ***
-I didn't get balena to work
+I didn't get balena to work.  Still testing this next section.
 ___________
 
 Install balena CLI in order to build the Tinker image
@@ -18,6 +18,7 @@ follow the prompts to set the network ssid and password
 run balenaEtcher to build an image on theSD card 
 or use the website to register the device
 https://dashboard.balena-cloud.com/apps/1700104/devices
+
 ______________________
 using this guide:
 https://blog.alexellis.io/first-impressions-asus-tinkerboard/
@@ -31,7 +32,8 @@ add kubernetes
 
 #### Install python 3.8.2
 
-https://tecadmin.net/install-python-3-8-ubuntu/
+use pyenv to install python
+https://installvirtual.com/how-to-install-python-3-8-0-on-debian/
 
 
 ``` linux
