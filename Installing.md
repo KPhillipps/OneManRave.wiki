@@ -1,6 +1,9 @@
 
 #### Install python 3.8.2
 
+https://tecadmin.net/install-python-3-8-ubuntu/
+
+
 ``` linux
 sudo apt install python3
 ```
