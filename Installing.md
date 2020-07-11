@@ -1,3 +1,9 @@
+
+
+***
+I didn't get balena to work
+___________
+
 Install balena CLI in order to build the Tinker image
 
 https://github.com/balena-io/balena-cli/blob/master/INSTALL.md#standalone-zip-package
@@ -12,7 +18,13 @@ follow the prompts to set the network ssid and password
 run balenaEtcher to build an image on theSD card 
 or use the website to register the device
 https://dashboard.balena-cloud.com/apps/1700104/devices
+______________________
+using this guide:
+https://blog.alexellis.io/first-impressions-asus-tinkerboard/
 
+add docker
+
+add kubernetes
 
 
 
