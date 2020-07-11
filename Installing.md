@@ -1,3 +1,21 @@
+Install balena CLI in order to build the Tinker image
+
+https://github.com/balena-io/balena-cli/blob/master/INSTALL.md#standalone-zip-package
+
+edit the image on the google drive to add a network
+
+change to the google drive SeeSound directory
+run the command 
+sudo balena local configure ./balena-cloud-asus-tinker-board-s-2.38.3+rev1-dev-v9.15.7.img
+follow the prompts to set the network ssid and password
+
+run balenaEtcher to build an image on theSD card 
+or use the website to register the device
+https://dashboard.balena-cloud.com/apps/1700104/devices
+
+
+
+
 
 #### Install python 3.8.2
 
